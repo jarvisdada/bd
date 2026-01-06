@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mansi! 🎂</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Background Elements -->
+    <div class="bg-hearts" id="bg-hearts"></div>
+
+    <!-- Main Content -->
+    <main class="container" id="main-content">
+        
+        <!-- Animated Entrance Text -->
+        <header class="fade-in-up">
+            <h1 class="main-title">✨ Happy Birthday Mansi ✨</h1>
+            <p class="subtitle">"A queen was born today..." �</p>
+            <p class="subtitle">Wishing you a day full of magic and joy! 💖</p>
+        </header>
+
+        <!-- Image Gallery / Slideshow -->
+        <section class="gallery fade-in-up delay-1">
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="images/1.jpg" alt="Mansi Photo 1">
+                </div>
+                <div class="slide fade">
+                    <img src="images/2.jpg" alt="Mansi Photo 2">
+                </div>
+                <div class="slide fade">
+                    <img src="images/3.jpg" alt="Mansi Photo 3">
+                </div>
+                <div class="slide fade">
+                    <img src="images/4.jpg" alt="Mansi Photo 4">
+                </div>
+                <div class="slide fade">
+                    <img src="images/5.jpg" alt="Mansi Photo 5">
+                </div>
+
+                <!-- Navigation Arrows -->
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+            </div>
+            <br>
+            <!-- Dots -->
+            <div style="text-align:center">
+                <span class="dot" onclick="currentSlide(1)"></span> 
+                <span class="dot" onclick="currentSlide(2)"></span> 
+                <span class="dot" onclick="currentSlide(3)"></span> 
+                <span class="dot" onclick="currentSlide(4)"></span> 
+                <span class="dot" onclick="currentSlide(5)"></span> 
+                <span class="dot" onclick="currentSlide(6)"></span> 
+                <span class="dot" onclick="currentSlide(7)"></span> 
+                <span class="dot" onclick="currentSlide(8)"></span> 
+                <span class="dot" onclick="currentSlide(9)"></span> 
+            </div>
+        </section>
+
+        <!-- Interactive Surprise Section -->
+        <div class="gift-section fade-in-up delay-2">
+            <p class="gift-text">I have a special surprise for you... 👇</p>
+            <div class="gift-box" id="giftBox">
+                <div class="lid"></div>
+                <div class="box"></div>
+            </div>
+        </div>
+
+        <!-- Hidden Audio (Auto-plays via JS) -->
+        <audio id="bgMusic" loop preload="auto">
+            <source src="music/happy-birthday.mp3" type="audio/mpeg">
+        </audio>
+
+    </main>
+
+    <!-- Surprise Overlay (Visible on load) -->
+    <div id="popupOverlay">
+        <div class="overlay-content">
+            <h1 class="surprise-title">💖 For You, Mansi 💖</h1>
+            <p class="surprise-message">
+                You are beautiful inside and out.<br>
+                May this year bring you as much happiness<br>
+                as you bring to everyone around you!<br>
+                <br>
+                Keep Smiling! 😊🌸
+            </p>
+            <button id="closePopup" class="close-btn" type="button">Back to Party 🎉</button>
+        </div>
+    </div>
+
+    <!-- Canvas for Confetti -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
